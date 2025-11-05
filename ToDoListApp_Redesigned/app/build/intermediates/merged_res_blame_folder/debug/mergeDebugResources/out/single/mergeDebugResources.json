@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_item_task.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_menu_task_detail.png.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\menu_task_detail.png"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_activity_edit_task.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\activity_edit_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_menu_view_tasks.png.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\menu_view_tasks.png"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_menu_add_task.png.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\menu_add_task.png"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_item_task_detail.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\item_task_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_activity_view_tasks.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\activity_view_tasks.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_item_task_remove.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\item_task_remove.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_activity_task_detail.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\activity_task_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_activity_add_task.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\activity_add_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.todolist.app-debug-32:/layout_activity_task_detail.xml.flat",
+        "source": "com.todolist.app-main-34:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_rounded_edittext_bg.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\rounded_edittext_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\layout_activity_remove.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\layout\\activity_remove.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-debug-32:\\drawable_remover.png.flat",
+        "source": "C:\\Users\\jmrib\\.gradle\\daemon\\8.10.2\\com.todolist.app-main-34:\\drawable\\remover.png"
+    }
+]
